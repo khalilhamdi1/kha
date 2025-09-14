@@ -1,0 +1,117 @@
+<app-header></app-header>
+
+<div class="admin-container">
+  
+
+  <div class="main-content">
+    
+    <div class="view-switcher">
+      <button class="switcher-btn" [class.active]="currentView === 'initial'" (click)="setView('initial')">
+        Validation Initiale
+        <span class="count-badge">{{ produitsInitiaux.length }}</span>
+      </button>
+      <button class="switcher-btn" [class.active]="currentView === 'final'" (click)="setView('final')">
+        Validation Finale
+        <span class="count-badge">{{ produitsFinaux.length }}</span>
+      </button>
+    </div>
+
+    <div *ngIf="isLoading" class="loading-state">
+        <p>Chargement des produits...</p>
+     </div>
+
+    <div *ngIf="!isLoading && currentView === 'initial'">
+      <div class="content-header">
+        <h2 class="section-title">Produits en attente de validation initiale</h2>
+      </div>
+
+      <div *ngIf="produitsInitiaux.length === 0" class="empty-state">
+        <div class="empty-icon">📋</div>
+        <h3>Aucun produit en attente</h3>
+        <p>Tous les produits ont été traités pour cette étape.</p>
+      </div>
+
+      <div *ngIf="produitsInitiaux.length > 0" class="projects-grid">
+        <div *ngFor="let product of produitsInitiaux" class="project-card">
+            <div class="project-media">
+                <div class="image-container">
+                  <img [src]="'https://localhost:7004/Upload/' + product.image" class="project-image" alt="{{ product.nom }}">
+                  <div class="image-overlay">
+                    <button class="zoom-button" (click)="openImageModal('https://localhost:7004/Upload/' + product.image, product.nom)"><mat-icon>zoom_in</mat-icon></button>
+                  </div>
+                </div>
+                <div class="image-container pdf-container-preview">
+                  <div class="pdf-preview"><mat-icon class="pdf-icon">picture_as_pdf</mat-icon><span class="pdf-label">CIN</span></div>
+                  <div class="image-overlay">
+                    <button class="zoom-button" (click)="openPdfModal('https://localhost:7004/cin/' + product.cin, 'CIN - ' + product.nom)"><mat-icon>visibility</mat-icon></button>
+                  </div>
+                </div>
+            </div>
+            <div class="project-content">
+                <span class="tag tag-category">{{ product.status }}</span>
+                <h3 class="project-title">{{ product.nom }}</h3>
+                <p class="project-description">{{ product.description }}</p>
+                <div class="metrics-row">
+                    <div class="metric"><mat-icon class="metric-icon">trending_up</mat-icon><div class="metric-content"><span class="metric-label">Montant</span><span class="metric-value">{{ product.montant | number }} DT</span></div></div>
+                    <div class="metric"><mat-icon class="metric-icon">schedule</mat-icon><div class="metric-content"><span class="metric-label">Période</span><span class="metric-value">{{ product.dateDeDebut | date:'dd/MM' }} - {{ product.dateDeFin | date:'dd/MM/yy' }}</span></div></div>
+                </div>
+                <div class="progress-section"><div class="progress-bar"><div class="progress-fill" [style.width.%]="product.pourcentage"></div></div><span class="progress-text">{{ product.pourcentage }}%</span></div>
+                <div class="action-buttons">
+                    <button (click)="approveInitial(product.id)" class="btn btn-approve"><mat-icon>check</mat-icon>Accepter</button>
+                    <button (click)="rejectProduct(product.id)" class="btn btn-reject"><mat-icon>close</mat-icon>Rejeter</button>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="!isLoading && currentView === 'final'">
+      <div class="content-header">
+        <h2 class="section-title">Produits en attente de validation finale</h2>
+      </div>
+
+      <div *ngIf="produitsFinaux.length === 0" class="empty-state">
+        <div class="empty-icon">✅</div>
+        <h3>Aucun produit à finaliser</h3>
+        <p>Tous les produits ont été traités pour cette étape.</p>
+      </div>
+
+      <div *ngIf="produitsFinaux.length > 0" class="projects-grid">
+        <div *ngFor="let product of produitsFinaux" class="project-card">
+            <div class="project-media">
+                <div class="image-container">
+                  <img [src]="'https://localhost:7004/Upload/' + product.image" class="project-image" alt="{{ product.nom }}">
+                  <div class="image-overlay">
+                    <button class="zoom-button" (click)="openImageModal('https://localhost:7004/Upload/' + product.image, product.nom)"><mat-icon>zoom_in</mat-icon></button>
+                  </div>
+                </div>
+                <div class="image-container pdf-container-preview">
+                  <div class="pdf-preview"><mat-icon class="pdf-icon">picture_as_pdf</mat-icon><span class="pdf-label">CIN</span></div>
+                  <div class="image-overlay">
+                    <button class="zoom-button" (click)="openPdfModal('https://localhost:7004/cin/' + product.cin, 'CIN - ' + product.nom)"><mat-icon>visibility</mat-icon></button>
+                  </div>
+                </div>
+            </div>
+            <div class="project-content">
+                <span class="tag tag-category">{{ product.status }}</span>
+                <h3 class="project-title">{{ product.nom }}</h3>
+                <p class="project-description">{{ product.description }}</p>
+                <div class="metrics-row">
+                    <div class="metric"><mat-icon class="metric-icon">trending_up</mat-icon><div class="metric-content"><span class="metric-label">Montant</span><span class="metric-value">{{ product.montant | number }} DT</span></div></div>
+                    <div class="metric"><mat-icon class="metric-icon">schedule</mat-icon><div class="metric-content"><span class="metric-label">Période</span><span class="metric-value">{{ product.dateDeDebut | date:'dd/MM' }} - {{ product.dateDeFin | date:'dd/MM/yy' }}</span></div></div>
+                </div>
+                <div class="progress-section"><div class="progress-bar"><div class="progress-fill" [style.width.%]="product.pourcentage"></div></div><span class="progress-text">{{ product.pourcentage }}%</span></div>
+                <div class="action-buttons">
+                    <button (click)="approveFinal(product.id)" class="btn btn-approve"><mat-icon>verified</mat-icon>Approuver</button>
+                    <button (click)="rejectProduct(product.id)" class="btn btn-reject"><mat-icon>close</mat-icon>Rejeter</button>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="showImageModal" class="image-modal" (click)="closeImageModal()">...</div>
+<div *ngIf="showPdfModal" class="pdf-modal">...</div>
+<div class="footer-bottom">©2025 Investi Tounsi. Tous Droits Réservés</div>

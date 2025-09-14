@@ -1,0 +1,141 @@
+<app-header></app-header>
+
+<div class="produits-container">
+  <div class="header">
+    <h2>Mes Produits Créés</h2>
+    <button class="btn-refresh" (click)="refreshProduits()" [disabled]="isLoading">
+      <span class="refresh-icon">🔄</span>
+      Actualiser
+    </button>
+    <button class="btn-create" (click)="ajouteProduit()">
+      Ajouter un produit
+    </button>
+  </div>
+
+  <div *ngIf="isLoading" class="loading-container">
+    <div class="spinner"></div>
+    <p>Chargement de vos produits...</p>
+  </div>
+
+  <div *ngIf="errorMessage" class="error-container">
+    <div class="error-icon">⚠️</div>
+    <p>{{ errorMessage }}</p>
+    <button class="btn-retry" (click)="refreshProduits()">Réessayer</button>
+  </div>
+
+  <div *ngIf="!isLoading && !errorMessage && !hasProduits" class="empty-state">
+    <div class="empty-icon">📦</div>
+    <h3>Aucun produit créé</h3>
+    <p>Vous n'avez pas encore créé de produits.</p>
+    <a routerLink="/ajouteProduit" class="btn-create">Créer mon premier produit</a>
+  </div>
+
+  <div *ngIf="!isLoading && hasProduits" class="produits-grid">
+    <div *ngFor="let produit of produits" class="produit-card">
+      
+      <div class="produit-image">
+        <img 
+          [src]="'https://localhost:7004/Upload/' + produit.image" 
+          [alt]="produit.nom"
+          onerror="this.src='assets/images/placeholder-product.png'"
+        >
+      </div>
+
+      <div class="produit-info">
+        <h3 class="produit-nom">{{ produit.nom }}</h3>
+        <p class="produit-description">{{ produit.description }}</p>
+        
+        <div class="produit-details">
+          <div class="detail-item">
+            <span class="label">Montant:</span>
+            <span class="value">{{ produit.montant | currency:'TND':'symbol':'1.3-3' }}</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Pourcentage:</span>
+            <span class="value">{{ produit.pourcentage }}%</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Période:</span>
+            <span class="value">
+              {{ produit.dateDeDebut | date:'dd/MM/yyyy' }} - 
+              {{ produit.dateDeFin | date:'dd/MM/yyyy' }}
+            </span>
+          </div>
+        </div>
+
+        <div class="produit-timeline">
+          <div *ngIf="produit.status === ProduitStatus.Rejected" class="status-rejected-block">
+            <mat-icon>cancel</mat-icon>
+            <span>Produit Rejeté</span>
+          </div>
+
+          <ng-container *ngIf="produit.status !== ProduitStatus.Rejected">
+            <div class="timeline-step completed">
+              <mat-icon class="icon">check_circle</mat-icon>
+              <span class="label">Soumis</span>
+            </div>
+
+            <div class="timeline-connector"></div>
+
+            <div class="timeline-step" [ngClass]="{
+              'completed': produit.status === ProduitStatus.PendingFinal || produit.status === ProduitStatus.Approved,
+              'current': produit.status === ProduitStatus.PendingInitial
+            }">
+              <mat-icon class="icon">
+                {{ (produit.status === ProduitStatus.PendingFinal || produit.status === ProduitStatus.Approved) ? 'check_circle' : (produit.status === ProduitStatus.PendingInitial ? 'hourglass_top' : 'radio_button_unchecked') }}
+              </mat-icon>
+              <span class="label">Approb. Initiale</span>
+            </div>
+
+            <div class="timeline-connector"></div>
+
+            <div class="timeline-step" [ngClass]="{
+              'completed': produit.status === ProduitStatus.Approved,
+              'current': produit.status === ProduitStatus.PendingFinal
+            }">
+              <mat-icon class="icon">
+                {{ produit.status === ProduitStatus.Approved ? 'verified' : (produit.status === ProduitStatus.PendingFinal ? 'hourglass_top' : 'radio_button_unchecked') }}
+              </mat-icon>
+              <span class="label">Approb. Finale</span>
+            </div>
+          </ng-container>
+        </div>
+      </div>
+
+      <div class="produit-actions">
+        <button 
+          *ngIf="produit.status === ProduitStatus.PendingInitial" 
+          class="btn-edit"
+          [routerLink]="['/modifier-produit', produit.id]"
+        >
+          Modifier
+        </button>
+        <span *ngIf="produit.status !== ProduitStatus.PendingInitial && produit.status !== ProduitStatus.Rejected" class="action-info">
+            Modification vérouillée
+        </span>
+        <span *ngIf="produit.status === ProduitStatus.Rejected" class="action-info rejected">
+            Rejeté
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="hasProduits" class="stats-container">
+    <div class="stat-item">
+      <span class="stat-number">{{ produits.length }}</span>
+      <span class="stat-label">Total produits</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">{{ getApprovedCount() }}</span>
+      <span class="stat-label">Approuvés</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">{{ getPendingCount() }}</span>
+      <span class="stat-label">En attente</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number">{{ getRejectedCount() }}</span>
+      <span class="stat-label">Rejetés</span>
+    </div>
+  </div>
+</div>

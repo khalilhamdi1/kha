@@ -1,0 +1,682 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\data\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\data\\answer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\data\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\data\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\data\\fichieruploader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\data\\fichieruploader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\data\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\data\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\controllers\\fileuploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\controllers\\fileuploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\data\\fichieruploderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\data\\fichieruploderdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\controllers\\answercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\controllers\\answercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\controllers\\questioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\controllers\\questioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\data\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\data\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205530_InitialAnswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\projet.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\projet.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierUploaderController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820212356_InitialAnswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820210648_InitialAnswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205709_InitialAnswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\Data\\20240802143521_InintialQuestionResponses.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723170808_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723161734_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723111052_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenerer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\Employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierGenererController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\EmployeeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploaderRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploderDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\FichierUploderDb\\20250310160943_InitialFichierUploader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\20250310142626_InitialEmployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\EmployeeRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Projet.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Helpers\\PasswordHasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\migrations\\20250320112520_initialemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\migrations\\20250320112520_initialemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|c:\\users\\rayen\\documents\\github\\dev_pfe\\projet\\migrations\\fichieruploderdb\\20250416221235_initialfichieruploder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C33AC46-BC85-4FBD-8E8A-9E9AD2D1BFEE}|Projet\\Projet.csproj|solutionrelative:projet\\migrations\\fichieruploderdb\\20250416221235_initialfichieruploder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\Question.cs",
+              "RelativeDocumentMoniker": "Projet\\Data\\Question.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\Question.cs",
+              "RelativeToolTip": "Projet\\Data\\Question.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T08:34:55.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FichierUploader.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\FichierUploader.cs",
+              "RelativeDocumentMoniker": "Projet\\Data\\FichierUploader.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\FichierUploader.cs",
+              "RelativeToolTip": "Projet\\Data\\FichierUploader.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T22:06:48.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Program.cs",
+              "RelativeDocumentMoniker": "Projet\\Program.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Program.cs",
+              "RelativeToolTip": "Projet\\Program.cs",
+              "ViewState": "AQIAADkAAAAAAAAAAAAwwEMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T00:00:13.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\appsettings.json",
+              "RelativeDocumentMoniker": "Projet\\appsettings.json",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\appsettings.json",
+              "RelativeToolTip": "Projet\\appsettings.json",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAowA8AAACaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-12T12:35:23.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Answer.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\Answer.cs",
+              "RelativeDocumentMoniker": "Projet\\Data\\Answer.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\Answer.cs",
+              "RelativeToolTip": "Projet\\Data\\Answer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T08:35:44.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileUploadController.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\FileUploadController.cs",
+              "RelativeDocumentMoniker": "Projet\\Controllers\\FileUploadController.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\FileUploadController.cs",
+              "RelativeToolTip": "Projet\\Controllers\\FileUploadController.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADgAAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T13:22:11.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\Employee.cs",
+              "RelativeDocumentMoniker": "Projet\\Data\\Employee.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\Employee.cs",
+              "RelativeToolTip": "Projet\\Data\\Employee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T23:53:09.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Projet\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Projet\\Controllers\\EmployeeController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAwAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T11:54:30.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250416221235_InitialFichierUploder.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Migrations\\FichierUploderDb\\20250416221235_InitialFichierUploder.cs",
+              "RelativeDocumentMoniker": "Projet\\Migrations\\FichierUploderDb\\20250416221235_InitialFichierUploder.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Migrations\\FichierUploderDb\\20250416221235_InitialFichierUploder.cs",
+              "RelativeToolTip": "Projet\\Migrations\\FichierUploderDb\\20250416221235_InitialFichierUploder.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T22:12:35.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FichierUploderDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\FichierUploderDbContext.cs",
+              "RelativeDocumentMoniker": "Projet\\Data\\FichierUploderDbContext.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\FichierUploderDbContext.cs",
+              "RelativeToolTip": "Projet\\Data\\FichierUploderDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-15T00:28:21.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnswerController.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\AnswerController.cs",
+              "RelativeDocumentMoniker": "Projet\\Controllers\\AnswerController.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\AnswerController.cs",
+              "RelativeToolTip": "Projet\\Controllers\\AnswerController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-07T10:36:49.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QuestionController.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\QuestionController.cs",
+              "RelativeDocumentMoniker": "Projet\\Controllers\\QuestionController.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Controllers\\QuestionController.cs",
+              "RelativeToolTip": "Projet\\Controllers\\QuestionController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-11T08:50:28.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Projet\\Data\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\EmployeeRepository.cs",
+              "RelativeToolTip": "Projet\\Data\\EmployeeRepository.cs",
+              "ViewState": "AQIAABUAAAAAAAAAAAAqwDsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T23:53:10.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Projet.http",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Projet.http",
+              "RelativeDocumentMoniker": "Projet\\Projet.http",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Projet.http",
+              "RelativeToolTip": "Projet\\Projet.http",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-03-18T12:00:17.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Projet\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Projet\\Properties\\launchSettings.json",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-18T11:47:59.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Projet\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Projet\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-14T23:53:06.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "20250320112520_InitialEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Migrations\\20250320112520_InitialEmployee.cs",
+              "RelativeDocumentMoniker": "Projet\\Migrations\\20250320112520_InitialEmployee.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Documents\\GitHub\\Dev_PFE\\Projet\\Migrations\\20250320112520_InitialEmployee.cs",
+              "RelativeToolTip": "Projet\\Migrations\\20250320112520_InitialEmployee.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T11:25:21.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FichierGenerer.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenerer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenerer.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenerer.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenerer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAIAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T20:59:53.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FichierUploader.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploader.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploader.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploader.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T20:38:50.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FichierUploaderController.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierUploaderController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierUploaderController.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierUploaderController.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierUploaderController.cs",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAowGUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T20:44:10.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\Employee.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\Employee.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\Employee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:05:14.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FichierGenererController.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierGenererController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierGenererController.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierGenererController.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\FichierGenererController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T15:42:01.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Controllers\\EmployeeController.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAAIwBIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T12:01:14.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FichierUploaderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploaderRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploaderRepository.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploaderRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploaderRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T22:41:17.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FichierGenererRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererRepository.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T22:42:02.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FichierUploderDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploderDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploderDbContext.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploderDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierUploderDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T22:40:38.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Program.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Program.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAOBvwD0AAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T23:48:30.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FichierGenererDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererDbContext.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\FichierGenererDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-09T22:41:43.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20250310160943_InitialFichierUploader.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\FichierUploderDb\\20250310160943_InitialFichierUploader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\FichierUploderDb\\20250310160943_InitialFichierUploader.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\FichierUploderDb\\20250310160943_InitialFichierUploader.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\FichierUploderDb\\20250310160943_InitialFichierUploader.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T16:09:43.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\appsettings.json",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\appsettings.json",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-01T13:07:39.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20250310142626_InitialEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\20250310142626_InitialEmployee.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\20250310142626_InitialEmployee.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\20250310142626_InitialEmployee.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Migrations\\20250310142626_InitialEmployee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-10T14:26:27.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\EmployeeRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\EmployeeRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADMAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T23:14:06.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T21:18:29.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Projet.csproj",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Projet.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Projet.csproj",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Projet.csproj",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Projet.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-07-29T14:14:47.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Helpers\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Helpers\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Helpers\\PasswordHasher.cs",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Stage\\Stage PFE\\GrandProjet\\Projet\\Projet\\Helpers\\PasswordHasher.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAIBJwBsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-24T23:48:15.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20240820212356_InitialAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820212356_InitialAnswer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820212356_InitialAnswer.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820212356_InitialAnswer.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820212356_InitialAnswer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T21:23:56.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20240820205709_InitialAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205709_InitialAnswer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205709_InitialAnswer.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205709_InitialAnswer.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205709_InitialAnswer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T20:57:09.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20240820210648_InitialAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820210648_InitialAnswer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820210648_InitialAnswer.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820210648_InitialAnswer.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820210648_InitialAnswer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T21:06:48.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20240820205530_InitialAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205530_InitialAnswer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205530_InitialAnswer.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205530_InitialAnswer.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\MiniProjet\\Projet\\Projet\\Migrations\\AnswerDbConetextMigrations\\20240820205530_InitialAnswer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T20:55:30.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20240802143521_InintialQuestionResponses.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\Data\\20240802143521_InintialQuestionResponses.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\Data\\20240802143521_InintialQuestionResponses.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\Data\\20240802143521_InintialQuestionResponses.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\Data\\20240802143521_InintialQuestionResponses.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-02T14:35:21.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20240723170808_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723170808_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723170808_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723170808_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723170808_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-23T17:08:09.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20240723161734_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723161734_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723161734_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723161734_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723161734_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-23T16:17:35.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20240723111052_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723111052_InitialCreate.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723111052_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\RAYEN\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723111052_InitialCreate.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\Projet\\Projet\\Migrations\\App2Db\\20240723111052_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-23T11:10:52.948Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\21652\\Downloads\\front (2) (4)\\front (2)\\Dev_PFE\\ChatApplicationYT-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D707C7-97E0-483C-9920-9C78B7C9BFE8}|ChatApplicationYT\\ChatApplicationYT.csproj|c:\\users\\21652\\downloads\\front (2) (4)\\front (2)\\dev_pfe\\chatapplicationyt-main\\chatapplicationyt\\hub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5D707C7-97E0-483C-9920-9C78B7C9BFE8}|ChatApplicationYT\\ChatApplicationYT.csproj|solutionrelative:chatapplicationyt\\hub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D707C7-97E0-483C-9920-9C78B7C9BFE8}|ChatApplicationYT\\ChatApplicationYT.csproj|c:\\users\\21652\\downloads\\front (2) (4)\\front (2)\\dev_pfe\\chatapplicationyt-main\\chatapplicationyt\\userroomconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5D707C7-97E0-483C-9920-9C78B7C9BFE8}|ChatApplicationYT\\ChatApplicationYT.csproj|solutionrelative:chatapplicationyt\\userroomconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\21652\\Downloads\\front (2) (4)\\front (2)\\Dev_PFE\\ChatApplicationYT-main\\ChatApplicationYT\\Hub\\ChatHub.cs",
+              "RelativeDocumentMoniker": "ChatApplicationYT\\Hub\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\21652\\Downloads\\front (2) (4)\\front (2)\\Dev_PFE\\ChatApplicationYT-main\\ChatApplicationYT\\Hub\\ChatHub.cs",
+              "RelativeToolTip": "ChatApplicationYT\\Hub\\ChatHub.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwDUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-19T09:26:32.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRoomConnection.cs",
+              "DocumentMoniker": "C:\\Users\\21652\\Downloads\\front (2) (4)\\front (2)\\Dev_PFE\\ChatApplicationYT-main\\ChatApplicationYT\\UserRoomConnection.cs",
+              "RelativeDocumentMoniker": "ChatApplicationYT\\UserRoomConnection.cs",
+              "ToolTip": "C:\\Users\\21652\\Downloads\\front (2) (4)\\front (2)\\Dev_PFE\\ChatApplicationYT-main\\ChatApplicationYT\\UserRoomConnection.cs",
+              "RelativeToolTip": "ChatApplicationYT\\UserRoomConnection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T08:44:24.845Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
